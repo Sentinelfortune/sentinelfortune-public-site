@@ -38,6 +38,16 @@ answering it.
 {% for u in site.data.universes -%}
 - {{ u.title }}: {{ u.blurb | strip_newlines }}
 {% endfor %}
+## Products
+
+Each page states what the product is, who it is for and what is included. Current price,
+licence and purchase are on the linked official product page.
+
+{% for p in site.data.shop_seo_products -%}
+{%- unless p.description contains "Practical system for" or p.description contains "Draft product" -%}
+- [{{ p.title }}]({{ '/shop/p/' | append: p.slug | append: '/' | absolute_url }}): {{ p.description | strip_newlines }}
+{% endunless -%}
+{%- endfor %}
 ## Commerce
 
 - [Digital Shop]({{ '/shop/' | absolute_url }}): downloadable operational products.
