@@ -344,6 +344,35 @@ function licenseLabel(type) {
   return labels[type] || type;
 }
 
+// Standard UTM parameters forwarded as campaign attribution only; the Worker re-validates them and they never affect price.
+// Source: this page URL, else the same-site page the visitor came from (e.g. /shop/p/<slug>/), kept for this tab session.
+function campaignAttribution() {
+  var keys = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"];
+  var read = function (search) {
+    var out = {}, found = false;
+    try {
+      var params = new URLSearchParams(search);
+      keys.forEach(function (k) {
+        var v = params.get(k);
+        if (v) { out[k] = v.slice(0, 64); found = true; }
+      });
+    } catch (e) {}
+    return found ? out : null;
+  };
+  var attribution = read(window.location.search);
+  if (!attribution && document.referrer) {
+    try {
+      var ref = new URL(document.referrer);
+      if (ref.origin === window.location.origin) attribution = read(ref.search);
+    } catch (e) {}
+  }
+  try {
+    if (attribution) sessionStorage.setItem("sfl_attribution", JSON.stringify(attribution));
+    else attribution = JSON.parse(sessionStorage.getItem("sfl_attribution") || "null");
+  } catch (e) {}
+  return attribution || {};
+}
+
 async function startCheckout(slug, btn) {
   var statusEl = document.getElementById("buyStatus");
   btn.disabled = true;
@@ -354,7 +383,7 @@ async function startCheckout(slug, btn) {
     var res = await fetch(apiBase() + "/shop/checkout", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ slug: slug }),
+      body: JSON.stringify({ slug: slug, attribution: campaignAttribution() }),
     });
     var data = await res.json();
 
