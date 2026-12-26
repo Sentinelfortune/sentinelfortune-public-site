@@ -1,5 +1,117 @@
 [
   {
+    "slug": "baby-shower-game-kit",
+    "title": "Baby Shower Game Kit — Personalized Printables",
+    "description": "Eleven printable baby shower games you personalize in your browser: unique gift-bingo cards for every guest, parent quiz, baby animal match, word games with answer keys, predictions, advice and wishes cards. US Letter.",
+    "category": "Events & Celebrations — baby shower games",
+    "coverImageUrl": "https://pub-34b490acdc744405a99b6707899b9caa.r2.dev/products/14c980ad-310d-4fe7-b080-540d8d76e218/images/cover-61496831-07fa-4566-b86a-c700910543ba.png"
+  },
+  {
+    "slug": "the-4-returns-customer-retention-toolkit",
+    "title": "The 4 Returns — Customer Retention Toolkit for Small Businesses",
+    "description": "A customer retention toolkit for small service businesses: an offline customer ledger with your Return Index, customer segments, a reactivation list in order, honest message scripts and a 30-day plan. Runs in your browser, no account, no data sent.",
+    "category": "Business & Professional — customer retention",
+    "coverImageUrl": "https://pub-34b490acdc744405a99b6707899b9caa.r2.dev/products/63347d97-1d55-4e25-b0ae-d659091172ec/images/cover-b4311b49-cf04-4fde-80ba-a00edcb333c0.png"
+  },
+  {
+    "slug": "les-4-retours-registre-client",
+    "title": "Les 4 Retours — Registre client et méthode de fidélisation pour petites entreprises (FR/EN)",
+    "description": "Faites revenir vos clients avec vos propres chiffres : registre client hors ligne, Indice de Retour, segments, liste de relance dans l'ordre, scripts honnêtes et plan sur 30 jours. Dans votre navigateur, sans compte, sans envoi de données.",
+    "category": "Entreprise et professionnel — fidélisation client",
+    "coverImageUrl": "https://pub-34b490acdc744405a99b6707899b9caa.r2.dev/products/641517f6-34f5-417b-aeac-46442b57da09/images/cover-b22920e4-6b83-4b25-8d9c-fb23b681a976.png"
+  },
+  {
+    "slug": "landscaping-materials-estimate-calculator",
+    "title": "Landscaping Materials & Estimate Calculator",
+    "description": "Turn measurements into a client-ready estimate: cubic yards of mulch and soil, tons of gravel, sod pallets, seed, pavers, edging and plants, plus labor, markup, an optional tax line you control and a deposit. Offline, in your browser.",
+    "category": "Business & Professional — trade estimating",
+    "coverImageUrl": "https://pub-34b490acdc744405a99b6707899b9caa.r2.dev/products/cfa6c313-e7e1-4690-b07d-033817a84fee/images/cover-bd4c953c-6175-47de-aa23-31725a46929e.png"
+  },
+  {
+    "slug": "hair-salon-operations-toolkit",
+    "title": "Hair Salon Operations Toolkit — Appointment Book, Clients, Rebooking & Commission Estimates",
+    "description": "Run the front desk of a small hair salon: an appointment book per stylist with no double bookings, service menu, client cards, rebooking and no-show rates, chair utilization, clients to invite back and an internal commission estimate. Offline, in your browser.",
+    "category": "Business & Professional — salon operations",
+    "coverImageUrl": "https://pub-34b490acdc744405a99b6707899b9caa.r2.dev/products/6366ef86-f0bf-42fc-9055-561152b58092/images/cover-2bfd465a-4834-49f1-89d8-4f4b411d3b67.png"
+  },
+  {
+    "slug": "food-truck-event-prep-toolkit",
+    "title": "Food Truck & Event Prep Toolkit — Stop Schedule, Batch Forecast, Shopping List & Load-Out",
+    "description": "Turn your schedule of stops and catered events into a prep plan: portions and whole batches per item, ingredient totals, a shopping list with pack counts, a load-out checklist and sales per hour by location. Offline, in your browser.",
+    "category": "Business & Professional — food truck operations",
+    "coverImageUrl": "https://pub-34b490acdc744405a99b6707899b9caa.r2.dev/products/0dd289f1-de7d-46db-8dbd-6fb5ad0afcb2/images/cover-665aa269-eebb-4a04-a0f7-3c23a3b281d5.png"
+  },
+  {
+    "slug": "fitness-studio-operations-toolkit",
+    "title": "Fitness Studio Operations Toolkit — Class Rosters, Class Packs, Attendance & Instructor Pay",
+    "description": "Run the front desk of a small studio: weekly schedule, rosters with capacity, class packs and unlimited passes with credits left, check-in, instructor pay, fill rates and members to reach out to. Offline, in your browser.",
+    "category": "Business & Professional — studio operations",
+    "coverImageUrl": "https://pub-34b490acdc744405a99b6707899b9caa.r2.dev/products/dd397a20-1d36-4a77-8e0c-d0105a995832/images/cover-81a6ad55-4fb3-4d4b-8e47-ea8824942842.png"
+  },
+  {
+    "slug": "fashion-boutique-operations-toolkit",
+    "title": "Fashion Boutique Operations Toolkit — Size Runs, Sell-Through, Markdowns & Open-to-Buy",
+    "description": "Make buying and markdown decisions from your own numbers: stock by style, color and size, sell-through, broken size runs, markdown suggestions from your rules, a size curve for the next order and a six-month open-to-buy plan. Offline, in your browser.",
+    "category": "Business & Professional — retail operations",
+    "coverImageUrl": "https://pub-34b490acdc744405a99b6707899b9caa.r2.dev/products/b44ccc6c-b0ec-4483-af2f-992977829d4f/images/cover-6c04330c-6ecc-4f3f-9e81-8e025e7c3007.png"
+  },
+  {
+    "slug": "auto-repair-shop-organization-toolkit",
+    "title": "Auto Repair Shop Organization Toolkit — Bay Board, Key Tags, Parts & Equipment",
+    "description": "Know where every vehicle, key, part and shared tool is: a bay board by status, key-tag and bay control, parts on order, an equipment register and printable daily board, key tags and bay signs. Offline, in your browser.",
+    "category": "Business & Professional — trade operations",
+    "coverImageUrl": "https://pub-34b490acdc744405a99b6707899b9caa.r2.dev/products/1b8e78c7-212e-4564-9457-982f65f4f4ed/images/cover-4e208c5c-a0cf-49e0-bb0a-9aa3c45dcf3a.png"
+  },
+  {
+    "slug": "the-lighthouse-at-gull-point-escape-game",
+    "title": "The Lighthouse at Gull Point — Interactive Escape Game for Families (Play Offline in Your Browser)",
+    "description": "An original escape game you play on screen: six rooms, six puzzles, a storm coming and a lamp to relight. Hints in every room, saved progress and a printable certificate. Ages 9+, about 45 minutes, no printing or setup.",
+    "category": "Games — escape games",
+    "coverImageUrl": "https://pub-34b490acdc744405a99b6707899b9caa.r2.dev/products/4575dba9-779e-4e20-ad78-97ed860bac76/images/cover-f4a2262a-803a-4ffc-bd3a-cd220aab0f36.png"
+  },
+  {
+    "slug": "family-recipe-keepsake-workbook",
+    "title": "The Family Recipe Keepsake Workbook — Save Family Recipes in 6 Weekends and Make Your Own Cookbook",
+    "description": "A 22-page printable workbook with an original method: list the dishes worth saving, interview the cooks, measure every handful while cooking beside them, write and test each recipe, then print your family cookbook from the templates inside.",
+    "category": "Home & Family — workbooks",
+    "coverImageUrl": "https://pub-34b490acdc744405a99b6707899b9caa.r2.dev/products/e965078f-960b-4f77-bdad-04d37392a8c4/images/cover-e8dd3b72-e31f-480c-8dcd-57d7c0ce7fd8.png"
+  },
+  {
+    "slug": "ratou-great-living-forest-activity-book",
+    "title": "RATOU — The Great Living Forest Activity Book (Ages 7–11, Printable)",
+    "description": "20 printable pages with RATOU the ratel and his friends from Book I: word searches, a crossword, a maze, a number code, logic grids, a real-animal quiz, drawing pages, a certificate and a full answer key. US Letter PDF.",
+    "category": "Kids & Family — activity books",
+    "coverImageUrl": "https://pub-34b490acdc744405a99b6707899b9caa.r2.dev/products/7e8fba8e-2a82-4bac-99a7-3996bc0c20f7/images/cover-c5c47e83-ad21-49a0-b382-35583ae76f40.png"
+  },
+  {
+    "slug": "lumen-large-print-logic-puzzles-vol-2",
+    "title": "Lumen — Large Print Logic Puzzles, Vol. 2",
+    "description": "100 new large-print puzzles in 5 levels: sudoku, binary grids, inequality grids and mazes, none repeated from Volume 1. Printable PDF in US Letter (A4 included), with solutions.",
+    "category": "Books & Reflection — puzzles",
+    "coverImageUrl": "https://pub-34b490acdc744405a99b6707899b9caa.r2.dev/products/718e26f1-7232-4c8b-b120-c357a02282bb/images/cover-39c52ea4-ba09-46e3-b0bd-f5c859a85cc6.png"
+  },
+  {
+    "slug": "lumen-large-print-logic-puzzles-vol-1",
+    "title": "Lumen — Large Print Logic Puzzles, Vol. 1",
+    "description": "100 original large-print puzzles in 5 levels: sudoku, binary grids, inequality grids and mazes. Printable PDF in US Letter (A4 included), with solutions.",
+    "category": "Books & Reflection — puzzles",
+    "coverImageUrl": "https://pub-34b490acdc744405a99b6707899b9caa.r2.dev/products/74478072-d1e0-4ffe-972b-4cf3923f1ee6/images/cover-0b36494a-a056-42ac-b51c-efca4f4a7b24.png"
+  },
+  {
+    "slug": "kids-birthday-party-kit",
+    "title": "Kids' Birthday Party Kit — Personalized Printable Games",
+    "description": "Ten printable party games for kids about 5–10, personalized with the birthday child's name and age: unique bingo cards, mazes, word search, scavenger hunt, freeze-dance cards and awards. US Letter.",
+    "category": "Events & Celebrations — kids' party games",
+    "coverImageUrl": "https://pub-34b490acdc744405a99b6707899b9caa.r2.dev/products/68f7c6f2-2060-4359-ac7b-cb508b5634a8/images/cover-20ceca96-1128-47d6-9793-6c924cae5266.png"
+  },
+  {
+    "slug": "bridal-shower-game-kit",
+    "title": "Bridal Shower Game Kit — Personalized Printables",
+    "description": "Ten printable bridal shower games you personalize in your browser: unique gift-bingo cards for every guest, quiz, word games with answer keys, advice and date-night cards. US Letter.",
+    "category": "Events & Celebrations — party games",
+    "coverImageUrl": "https://pub-34b490acdc744405a99b6707899b9caa.r2.dev/products/48f1ca1a-87bd-46bf-8a7d-797e543daf3e/images/cover-0962ae39-de8d-4115-b418-fa032f10188b.png"
+  },
+  {
     "slug": "ai-prompt-library",
     "title": "AI Prompt Library",
     "description": "A collection of AI prompt templates with Excel toolkit, offline workspace and accompanying ebook.",
