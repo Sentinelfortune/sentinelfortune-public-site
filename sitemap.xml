@@ -29,6 +29,7 @@ advertised to a crawler.
   <url><loc>{{ product_page | absolute_url }}</loc></url>
 {%- endfor %}
   <url><loc>{{ '/shop/p/' | absolute_url }}</loc></url>
+  <url><loc>{{ '/resources/13-week-cash-check/' | absolute_url }}</loc></url>
 {%- assign hubs = "/products/,/articles/,/guides/,/updates/,/about/,/faq/,/contact/" | split: "," %}
 {%- for h in hubs %}
   <url>
